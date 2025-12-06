@@ -1,0 +1,46 @@
+# ==============================
+# General
+# ==============================
+
+# Dependency directories
+node_modules/
+
+# Build output
+build/
+dist/
+
+# Logs
+*.log
+
+# Environment variable files
+.env
+.env.*
+
+
+
+# ==============================
+# OS-specific
+# ==============================
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+
+# ==============================
+# Project-specific
+# ==============================
+
+# Ignore images in public folder
+public/images/
+
+# Optional: ignore uploads or generated content
+# public/uploads/
+# tmp/
+# Ignore uploaded or generated images (if any)
+# Ignore uploaded or generated images (if any)
+public/uploads
+uploads
